@@ -1,0 +1,8 @@
+Nombres: Lidia
+Apellidos: Vicente
+Edad: 19 años
+Estatura: 1 metros
+Telefono: 9614589553
+Genero: Mujer
+----------------------------------------
+
